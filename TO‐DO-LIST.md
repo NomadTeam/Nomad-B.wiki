@@ -20,7 +20,7 @@
 - npm install --only production
 - run : npm install --only production
 
-**2. API 명세서 작성하기**
+**2. API 명세서 작성하기** <br/>
 **3. API 구현**
 - 검색 API
 - 추천순 & 가나다순 API
